@@ -271,3 +271,20 @@ For issues, questions, or suggestions, please open an issue on GitHub.
 ---
 
 **Built with ❤️ for seamless team collaboration**
+
+## 🚀 Live Demo
+
+**[View Live Application](https://flowstate-production.onrender.com)**
+
+Experience real-time collaboration features live!
+
+## 📦 Quick Start
+
+```bash
+pnpm install
+pnpm dev
+```
+
+## 🌐 Deployment
+
+Deployed on Render.com. See `DEPLOYMENT.md` for details.
